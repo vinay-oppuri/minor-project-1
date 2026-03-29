@@ -1,0 +1,28 @@
+﻿[
+  {
+    "eventTime": "2026-03-29T20:30:10Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "DeleteDBInstance",
+    "sourceIPAddress": "185.156.177.42",
+    "userAgent": "Boto3/1.26.151",
+    "userIdentity": {
+      "arn": "arn:aws:iam::123456789012:user/admin-ops",
+      "accessKeyId": "AKIA_ONLY_DELETE_A",
+      "accountId": "123456789012"
+    },
+    "awsRegion": "us-east-1"
+  },
+  {
+    "eventTime": "2026-03-29T20:30:40Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "TerminateInstances",
+    "sourceIPAddress": "91.240.118.20",
+    "userAgent": "curl/8.0",
+    "userIdentity": {
+      "arn": "arn:aws:iam::123456789012:user/admin-ops",
+      "accessKeyId": "AKIA_ONLY_DELETE_B",
+      "accountId": "123456789012"
+    },
+    "awsRegion": "us-east-1"
+  }
+]

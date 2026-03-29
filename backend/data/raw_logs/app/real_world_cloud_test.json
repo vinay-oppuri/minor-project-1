@@ -1,0 +1,45 @@
+﻿{
+  "logs": [
+    {
+      "eventTime": "2026-03-29T20:15:01Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "AssumeRole",
+      "sourceIPAddress": "10.0.0.15",
+      "userAgent": "aws-cli/2.11",
+      "userIdentity": {
+        "arn": "arn:aws:iam::123456789012:user/devops",
+        "accessKeyId": "AKIA_BASELINE",
+        "accountId": "123456789012"
+      },
+      "awsRegion": "us-east-1"
+    },
+    {
+      "eventTime": "2026-03-29T20:16:15Z",
+      "eventSource": "rds.amazonaws.com",
+      "eventName": "DeleteDBInstance",
+      "sourceIPAddress": "185.156.177.42",
+      "userAgent": "Boto3/1.26.151",
+      "userIdentity": {
+        "arn": "arn:aws:iam::123456789012:user/devops",
+        "accessKeyId": "AKIA_NEW_KEY",
+        "accountId": "123456789012"
+      },
+      "awsRegion": "us-east-1"
+    }
+  ],
+  "metrics": [
+    {
+      "timestamp": "2026-03-29T20:16:16Z",
+      "provider": "aws",
+      "account_id": "123456789012",
+      "region": "us-east-1",
+      "service": "rds",
+      "instance_id": "db-primary-1",
+      "cpu_pct": 98.0,
+      "memory_pct": 96.0,
+      "io_wait_pct": 91.0,
+      "request_rate": 18.0,
+      "network_egress_mb": 920.0
+    }
+  ]
+}

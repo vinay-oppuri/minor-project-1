@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-03-29T12:10:00Z",
+    "level": "ERROR",
+    "service": "ml-trainer",
+    "message": "Suspicious outbound transfer 2.6GB from pod to 203.0.113.88"
+  },
+  {
+    "timestamp": "2026-03-29T12:10:01Z",
+    "level": "ERROR",
+    "service": "storage-service",
+    "message": "Large transfer observed on restricted dataset path /finance/quarterly"
+  },
+  {
+    "timestamp": "2026-03-29T12:10:02Z",
+    "level": "WARN",
+    "service": "api-gateway",
+    "message": "Request completed status=200 latency_ms=45"
+  },
+  {
+    "timestamp": "2026-03-29T12:10:03Z",
+    "level": "ERROR",
+    "service": "storage-service",
+    "message": "Data exfil pattern detected for service account export-bot"
+  }
+]

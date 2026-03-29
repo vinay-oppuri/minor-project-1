@@ -1,0 +1,92 @@
+[
+  {
+    "timestamp": "2026-03-29T09:00:00Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "Request completed status=200 latency_ms=42"
+  },
+  {
+    "timestamp": "2026-03-29T09:00:02Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User alice authenticated successfully from 10.0.2.11"
+  },
+  {
+    "timestamp": "2026-03-29T09:00:04Z",
+    "level": "INFO",
+    "service": "ml-trainer",
+    "message": "Training job heartbeat epoch=3 gpu_util=68"
+  },
+  {
+    "timestamp": "2026-03-29T09:00:06Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "Request completed status=200 latency_ms=39"
+  },
+  {
+    "timestamp": "2026-03-29T09:00:08Z",
+    "level": "INFO",
+    "service": "k8s-controller",
+    "message": "Pod autoscaler adjusted replicas from 6 to 7"
+  },
+  {
+    "timestamp": "2026-03-29T09:00:10Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User bob authenticated successfully from 10.0.2.44"
+  },
+  {
+    "timestamp": "2026-03-29T09:00:12Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "Request completed status=200 latency_ms=33"
+  },
+  {
+    "timestamp": "2026-03-29T09:00:14Z",
+    "level": "WARN",
+    "service": "storage-service",
+    "message": "Disk utilization reached 72 percent on volume vol-17"
+  },
+  {
+    "timestamp": "2026-03-29T09:00:16Z",
+    "level": "INFO",
+    "service": "ml-trainer",
+    "message": "Checkpoint uploaded size_mb=128 destination=s3://ml-backups/ckpt-103"
+  },
+  {
+    "timestamp": "2026-03-29T09:00:18Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "Request completed status=200 latency_ms=36"
+  },
+  {
+    "timestamp": "2026-03-29T09:00:20Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User carol authenticated successfully from 10.0.2.28"
+  },
+  {
+    "timestamp": "2026-03-29T09:00:22Z",
+    "level": "INFO",
+    "service": "k8s-controller",
+    "message": "Node health check passed node=worker-03"
+  },
+  {
+    "timestamp": "2026-03-29T09:00:24Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "Request completed status=200 latency_ms=31"
+  },
+  {
+    "timestamp": "2026-03-29T09:00:26Z",
+    "level": "INFO",
+    "service": "storage-service",
+    "message": "Background compaction completed segment=41"
+  },
+  {
+    "timestamp": "2026-03-29T09:00:28Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "Request completed status=200 latency_ms=37"
+  }
+]

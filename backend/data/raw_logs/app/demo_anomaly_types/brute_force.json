@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-03-29T12:00:00Z",
+    "level": "ERROR",
+    "service": "auth-service",
+    "message": "Login failed for user admin from IP 203.0.113.10"
+  },
+  {
+    "timestamp": "2026-03-29T12:00:01Z",
+    "level": "ERROR",
+    "service": "auth-service",
+    "message": "Login failed for user admin from IP 203.0.113.11"
+  },
+  {
+    "timestamp": "2026-03-29T12:00:02Z",
+    "level": "ERROR",
+    "service": "auth-service",
+    "message": "Authentication failed for privileged account root from IP 203.0.113.12"
+  },
+  {
+    "timestamp": "2026-03-29T12:00:03Z",
+    "level": "WARN",
+    "service": "api-gateway",
+    "message": "Request completed status=200 latency_ms=41"
+  }
+]
